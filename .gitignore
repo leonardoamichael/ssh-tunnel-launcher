@@ -1,0 +1,8 @@
+profiles.json
+profiles.backup-*.json
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+.vscode/

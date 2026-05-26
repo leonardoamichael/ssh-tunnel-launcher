@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Example Remote Machine",
+    "host": "192.168.1.100",
+    "username": "your_username",
+    "sshPort": 22,
+    "defaultLocalFolder": "C:\\Users\\YourName\\Downloads\\SSH-Transfers",
+    "defaultRemoteFolder": "/home/your_username/outputs",
+    "tunnels": [
+      {
+        "label": "Example Web App",
+        "localPort": 8080,
+        "remoteHost": "127.0.0.1",
+        "remotePort": 3000,
+        "browserUrl": "http://127.0.0.1:8080"
+      },
+      {
+        "label": "Example API",
+        "localPort": 11434,
+        "remoteHost": "127.0.0.1",
+        "remotePort": 11434,
+        "browserUrl": ""
+      }
+    ]
+  }
+]
+
